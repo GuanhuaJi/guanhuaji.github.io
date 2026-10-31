@@ -139,12 +139,15 @@ section h2 {
 
 .pub-thumb {
   flex: 0 0 215px;
+  width: 215px;
+  min-width: 0;
   align-self: center;
 }
 
 .pub-thumb img,
 .pub-thumb video {
   width: 215px;
+  max-width: 100%;
   height: auto;
   display: block;
   border-radius: 8px;
@@ -152,7 +155,7 @@ section h2 {
   background: #fff;
 }
 
-.pub-info { flex: 1 1 auto; }
+.pub-info { flex: 1 1 auto; min-width: 0; }
 
 .pub-info h3 {
   font-size: 1.02rem;
