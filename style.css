@@ -142,7 +142,8 @@ section h2 {
   align-self: center;
 }
 
-.pub-thumb img {
+.pub-thumb img,
+.pub-thumb video {
   width: 215px;
   height: auto;
   display: block;
@@ -238,7 +239,7 @@ footer {
   .hero { flex-direction: column-reverse; align-items: center; text-align: left; }
   .portrait { margin: 0 0 6px; }
   .pub { flex-direction: column; margin: 0 0 18px; padding: 14px; }
-  .pub-thumb, .pub-thumb img { width: 100%; flex-basis: auto; height: auto; }
+  .pub-thumb, .pub-thumb img, .pub-thumb video { width: 100%; flex-basis: auto; height: auto; }
   .news-list li { flex-direction: column; gap: 0; padding: 8px 0; }
   .news-list .date { flex-basis: auto; padding-top: 0; }
   main { padding-top: 36px; }
