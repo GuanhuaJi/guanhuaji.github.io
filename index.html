@@ -63,14 +63,26 @@
     <h2>Publications</h2>
 
     <div class="pub">
-      <div class="pub-thumb">
-        <a href="assets/haptic-demonstrations.png" aria-label="View haptic teleoperation setup">
-          <img src="assets/haptic-demonstrations.png" width="215" alt="Haptic teleoperation system with a FANUC robot, force/torque sensor, and force-feedback device" loading="lazy">
+      <div class="pub-thumb haptic-media">
+        <a href="assets/haptic-hexkey-demo.mp4" aria-label="View HexKey data collection video">
+          <video width="215" autoplay loop muted playsinline preload="metadata" poster="assets/haptic-hexkey-poster.jpg" aria-label="HexKey data collection, external camera on the left and wrist camera on the right">
+            <source src="assets/haptic-hexkey-demo.mp4" type="video/mp4">
+          </video>
+        </a>
+        <a href="assets/haptic-hexkey-experiment.png" aria-label="View full HexKey experiment figure">
+          <img src="assets/haptic-hexkey-experiment.png" width="215" alt="HexKey experiment setup, demonstration sequence, task stages, and results" loading="lazy">
         </a>
       </div>
       <div class="pub-info">
-        <h3>Diagnosing Haptic Demonstrations for Contact-Rich Manipulation</h3>
-        <p class="tldr">We study how haptic feedback during teleoperation changes demonstration quality and policy learning. Across three contact-rich tasks, we compare demonstrations collected with and without haptic feedback while keeping policy architecture and inputs fixed. We examine how demonstrators respond to contact states that are difficult to infer visually, and how these differences affect learned force regulation.</p>
+        <h3>When Vision Falls Short: Haptic Feedback in Demonstrations for Contact-Rich Manipulation</h3>
+        <p class="authors"><strong>Guanhua Ji*</strong>, Yixiao Wang*, Ryoga Yuzawa, Jiake Wang, Boyuan Liang, Mingrui Yu, Masayoshi Tomizuka</p>
+        <p class="venue">Manuscript in preparation &nbsp;·&nbsp; *Equal contribution</p>
+        <p class="tldr">We built a teleoperation system with haptic feedback to study how demonstrators' sense of contact shapes learned manipulation skills. Across three tasks with progressively limited visual contact information, policies learned more reliable contact behavior from haptic demonstrations, with larger benefits as visual information became more limited. Our analysis examines how haptic feedback helps demonstrators maintain steady contact and adjust their actions across contact phases.</p>
+        <p class="pub-links">
+          <a href="https://github.com/GuanhuaJi/haptic-policy-learning">code</a>
+          <a href="assets/haptic-hexkey-demo.mp4">video</a>
+          <a href="assets/haptic-hexkey-experiment.png">experiment</a>
+        </p>
       </div>
     </div>
 

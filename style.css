@@ -247,3 +247,5 @@ footer {
   .news-list .date { flex-basis: auto; padding-top: 0; }
   main { padding-top: 36px; }
 }
+
+.haptic-media { display: flex; flex-direction: column; gap: 12px; }
