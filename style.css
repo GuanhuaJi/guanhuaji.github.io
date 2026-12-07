@@ -6,10 +6,10 @@
   --faint: #8b949e;
   --link: #1a56a0;
   --link-hover: #0d3b73;
-  --accent: #b3541e;
+  --accent: #b4232c;
   --rule: #e3e8ee;
   --card: #f7f9fc;
-  --max: 860px;
+  --max: 1120px;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -128,7 +128,7 @@ section h2 {
 /* ---------- Publications ---------- */
 .pub {
   display: flex;
-  gap: 26px;
+  gap: 32px;
   padding: 18px;
   margin: 0 -18px 10px;
   border-radius: 12px;
@@ -138,15 +138,15 @@ section h2 {
 .pub:hover { background: var(--card); }
 
 .pub-thumb {
-  flex: 0 0 215px;
-  width: 215px;
+  flex: 0 0 260px;
+  width: 260px;
   min-width: 0;
   align-self: center;
 }
 
 .pub-thumb img,
 .pub-thumb video {
-  width: 215px;
+  width: 260px;
   max-width: 100%;
   height: auto;
   display: block;
@@ -173,8 +173,14 @@ section h2 {
 }
 
 .award {
+  display: inline-block;
   color: var(--accent);
-  font-weight: 600;
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.94rem;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: #fff0f1;
 }
 
 .tldr {
@@ -182,6 +188,8 @@ section h2 {
   color: var(--muted);
   margin-bottom: 8px;
 }
+
+.pub-links { display: flex; flex-wrap: wrap; gap: 6px; }
 
 .pub-links a {
   font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;

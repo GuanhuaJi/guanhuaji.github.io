@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guanhua Ji</title>
   <meta name="description" content="Guanhua Ji — robotics researcher at the University of Pennsylvania GRASP Lab. Robot manipulation, cross-embodiment learning, and generative models for robot learning.">
-  <link rel="stylesheet" href="style.css?v=20261031-video">
+  <link rel="stylesheet" href="style.css?v=20261206-wide">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
 </head>
 <body>
@@ -52,7 +52,7 @@
       <li><span class="date">Dec 2026</span><span class="entry">We submitted <a href="assets/haptic-feedback-paper.pdf">Beyond Task Success: How Haptic Feedback Shapes Demonstrations for Robot Learning</a> to RSS.</span></li>
       <li><span class="date">Sep 2026</span><span class="entry">Our preprint <a href="https://arxiv.org/abs/2609.19137">Dreaming the Sound of Contact</a> is available, with <a href="https://dreamingcontactsound.github.io/#results">real-robot videos</a>.</span></li>
       <li><span class="date">May 2026</span><span class="entry">Started working on haptic teleoperation for force-aware robot learning at Prof. Masayoshi Tomizuka's Mechanical Systems Control Lab, UC Berkeley.</span></li>
-      <li><span class="date">2026</span><span class="entry"><em>OXE-AugE</em> was accepted to <strong>ICML</strong> as a <strong>Spotlight</strong>!</span></li>
+      <li><span class="date">2026</span><span class="entry"><em>OXE-AugE</em> was accepted to <strong>ICML</strong> as a <strong class="award">Spotlight</strong>!</span></li>
       <li><span class="date">Oct 2025</span><span class="entry">Joined the Figueroa Robotics Lab at Penn GRASP.</span></li>
       <li><span class="date">Aug 2025</span><span class="entry">Started my M.S.E. in Robotics at the University of Pennsylvania.</span></li>
       <li><span class="date">Jun 2025</span><span class="entry">Graduated from UCLA with a B.S. in Computer Science (GPA 3.95).</span></li>
@@ -75,7 +75,7 @@
         <h3>Beyond Task Success: How Haptic Feedback Shapes Demonstrations for Robot Learning</h3>
         <p class="authors"><strong>Guanhua Ji*</strong>, Yixiao Wang*, Ryoga Yuzawa, Jiake Wang, Boyuan Liang, Mingrui Yu, Masayoshi Tomizuka</p>
         <p class="venue">Submitted to <em>RSS</em> &nbsp;·&nbsp; *Equal contribution</p>
-        <p class="tldr">We built a teleoperation system with haptic feedback to study how demonstrators' sense of contact shapes learned manipulation skills. Across three tasks with progressively limited visual contact information, policies learned more reliable contact behavior from haptic demonstrations, with larger benefits as visual information became more limited. Our analysis examines how haptic feedback helps demonstrators maintain steady contact and adjust their actions across contact phases.</p>
+        <p class="tldr">We test whether haptic feedback makes demonstrated contact forces more predictable and helps learned policies respond more reliably to contact.</p>
         <p class="pub-links">
           <a href="assets/haptic-feedback-paper.pdf">paper</a>
           <a href="https://github.com/GuanhuaJi/haptic-policy-learning">code</a>
@@ -96,7 +96,7 @@
         <h3>Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation</h3>
         <p class="authors"><strong>Guanhua Ji*</strong>, Tianyu Li*, Dayoon Suh, Yuqian Zhang, Boyan Zhang, Nadia Figueroa</p>
         <p class="venue">Submitted to <em>ICRA 2027</em> &nbsp;·&nbsp; *Equal contribution</p>
-        <p class="tldr">Generated video provides motion, while generated audio shapes desired contact-force profiles. Our pipeline achieves 90% zero-shot success across four contact-rich tasks, versus 20% for a kinematic-only baseline. We also generate 200 force-aware demonstrations to train Diffusion Policies that generalize to new object placements and appearances.</p>
+        <p class="tldr">We use generated video and audio to guide zero-shot force-aware manipulation and produce demonstrations for policy learning.</p>
         <p class="pub-links">
           <a href="https://dreamingcontactsound.github.io/">project page</a>
           <a href="https://arxiv.org/abs/2609.19137">paper</a>
@@ -118,7 +118,7 @@
         <h3>OXE-AugE: A Large-Scale Robot Augmentation of OXE for Scaling Cross-Embodiment Policy Learning</h3>
         <p class="authors"><strong>Guanhua Ji*</strong>, Harsha Polavaram*, Lawrence Yunliang Chen*, Sandeep Bajamahal, Zehan Ma, Simeon Adebola, Chenfeng Xu, Ken Goldberg</p>
         <p class="venue"><em>ICML</em>, 2026 &nbsp;·&nbsp; <span class="award">Spotlight</span> &nbsp;·&nbsp; *Equal contribution</p>
-        <p class="tldr">AugE-Toolkit retargets existing demonstrations to new robot embodiments, producing over 4.4 million trajectories across nine embodiments. Scaling augmentation improves policy generalization to unseen robots and robustness to visual changes. Fine-tuned OpenVLA-OFT and π0 achieve average task scores of 75% and 82% on an unseen robot–gripper configuration.</p>
+        <p class="tldr">We augment existing robot demonstrations across embodiments, releasing 4.4 million trajectories to improve cross-embodiment policy learning.</p>
         <p class="pub-links">
           <a href="https://oxe-auge.github.io/">project page</a>
           <a href="https://oxe-auge.github.io/static/OXE-AugE.pdf">paper</a>
