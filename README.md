@@ -8,7 +8,7 @@ GitHub Pages publishes the root of the `main` branch.
 
 - `index.html`: homepage content and publication-card navigation.
 - `style.css`: layout and typography.
-- `papers/`: publication PDFs, named with their full paper titles. Colons are replaced by hyphens for portable filenames.
+- `papers/`: publication PDFs with short, lowercase, hyphen-separated filenames: `haptic-feedback.pdf`, `dreaming-contact.pdf`, and `oxe-auge.pdf`.
 - `assets/`: current CV (`Guanhua Ji CV.pdf`), portrait, and publication images/videos. `cv.pdf` is a compatibility copy for previously shared URLs.
 - `assets/fonts/`: the Lato fonts used by the page and their license.
 
@@ -18,4 +18,4 @@ Every publication PDF button opens a PDF hosted in `papers/` on this site. Websi
 
 ## Updating
 
-Replace a paper in `papers/` and update its homepage link if its title changes. Preserve previously shared URLs when practical. Check PDF titles, author lists, local links, and the page before committing and pushing to `main`.
+Replace a paper in `papers/` while keeping its short filename stable, even if its title changes. Preserve previously shared URLs when practical. Check PDF titles, author lists, local links, and the page before committing and pushing to `main`.
