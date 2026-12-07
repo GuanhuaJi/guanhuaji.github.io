@@ -9,7 +9,7 @@ GitHub Pages publishes the root of the `main` branch.
 - `index.html`: homepage content and publication-card navigation.
 - `style.css`: layout and typography.
 - `papers/`: publication PDFs, named with their full paper titles. Colons are replaced by hyphens for portable filenames.
-- `assets/`: current CV, portrait, and publication images/videos.
+- `assets/`: current CV (`Guanhua Ji CV.pdf`), portrait, and publication images/videos. `cv.pdf` is a compatibility copy for previously shared URLs.
 - `assets/fonts/`: the Lato fonts used by the page and their license.
 
 Every publication PDF button opens a PDF hosted in `papers/` on this site. Website, Code, Dataset, and Video links retain their respective destinations. Cards with a Website link also open that site when their non-link area is clicked.
