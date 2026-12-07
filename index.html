@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guanhua Ji</title>
   <meta name="description" content="Guanhua Ji — robotics researcher at the University of Pennsylvania GRASP Lab. Robot manipulation, cross-embodiment learning, and generative models for robot learning.">
-  <link rel="stylesheet" href="style.css?v=20261206-exact-font">
+  <link rel="stylesheet" href="style.css?v=20261206-card-links">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
 </head>
 <body>
@@ -97,7 +97,7 @@
       <div class="pub-info">
         <h3><a href="https://oxe-auge.github.io/">OXE-AugE: A Large-Scale Robot Augmentation of OXE for Scaling Cross-Embodiment Policy Learning</a></h3>
         <p class="authors"><strong>Guanhua Ji*</strong>, Harsha Polavaram*, Lawrence Yunliang Chen*, Sandeep Bajamahal, Zehan Ma, Simeon Adebola, Chenfeng Xu, Ken Goldberg</p>
-        <p class="venue">International Conference on Machine Learning (<strong class="conference">ICML</strong>) 2026 &nbsp;·&nbsp; <span class="award">Spotlight</span></p>
+        <p class="venue">International Conference on Machine Learning (<strong class="conference">ICML</strong>) 2026 &nbsp;·&nbsp; <span class="award">Spotlight, 2.2%</span></p>
         <p class="pub-links">
           <a href="https://oxe-auge.github.io/">Website</a>
           <a href="https://oxe-auge.github.io/static/OXE-AugE.pdf">PDF</a>
@@ -163,5 +163,22 @@
   </footer>
 
 </main>
+<script>
+  document.querySelectorAll('.pub').forEach(card => {
+    const website = [...card.querySelectorAll('.pub-links a')]
+      .find(link => link.textContent.trim() === 'Website');
+    if (!website) return;
+    card.classList.add('has-website');
+    card.addEventListener('click', event => {
+      if (event.target.closest('a, button, input, select, textarea') ||
+          window.getSelection().toString() || event.button !== 0) return;
+      if (event.metaKey || event.ctrlKey || event.shiftKey) {
+        window.open(website.href, '_blank', 'noopener');
+      } else {
+        window.location.assign(website.href);
+      }
+    });
+  });
+</script>
 </body>
 </html>
