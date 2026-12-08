@@ -6,13 +6,8 @@
   <title>Guanhua Ji</title>
   <meta name="description" content="Guanhua Ji — robotics researcher at the University of Pennsylvania GRASP Lab. Robot manipulation, cross-embodiment learning, and generative models for robot learning.">
   <script>
-    // Apply the saved preference before painting the page.
-    (() => {
-      let saved;
-      try { saved = localStorage.getItem('theme'); } catch (_) {}
-      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark'
-        ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    })();
+    // Always open in light mode; visitors can switch for this visit.
+    document.documentElement.dataset.theme = 'light';
   </script>
   <link rel="stylesheet" href="style.css?v=20261207-rounded-previews">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
@@ -177,9 +172,6 @@
 </main>
 <script>
   const themeToggle = document.querySelector('.theme-toggle');
-  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
-  let explicitTheme = false;
-  try { explicitTheme = ['light', 'dark'].includes(localStorage.getItem('theme')); } catch (_) {}
   function updateThemeButton() {
     const dark = document.documentElement.dataset.theme === 'dark';
     themeToggle.setAttribute('aria-pressed', String(dark));
@@ -189,15 +181,7 @@
   themeToggle.addEventListener('click', () => {
     const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = theme;
-    explicitTheme = true;
-    try { localStorage.setItem('theme', theme); } catch (_) {}
     updateThemeButton();
-  });
-  systemTheme.addEventListener('change', event => {
-    if (!explicitTheme) {
-      document.documentElement.dataset.theme = event.matches ? 'dark' : 'light';
-      updateThemeButton();
-    }
   });
   document.querySelectorAll('.pub').forEach(card => {
     const website = [...card.querySelectorAll('.pub-links a')]
