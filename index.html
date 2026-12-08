@@ -5,11 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guanhua Ji</title>
   <meta name="description" content="Guanhua Ji — robotics researcher at the University of Pennsylvania GRASP Lab. Robot manipulation, cross-embodiment learning, and generative models for robot learning.">
-  <link rel="stylesheet" href="style.css?v=20261207-larger-previews">
+  <script>
+    // Apply the saved preference before painting the page.
+    (() => {
+      let saved;
+      try { saved = localStorage.getItem('theme'); } catch (_) {}
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark'
+        ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v=20261207-theme">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
 </head>
 <body>
 <main>
+  <div class="theme-toolbar">
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode">
+      <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/></svg>
+      <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+    </button>
+  </div>
 
   <!-- ======================= Header ======================= -->
   <header class="hero">
@@ -161,6 +176,29 @@
 
 </main>
 <script>
+  const themeToggle = document.querySelector('.theme-toggle');
+  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+  let explicitTheme = false;
+  try { explicitTheme = ['light', 'dark'].includes(localStorage.getItem('theme')); } catch (_) {}
+  function updateThemeButton() {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    themeToggle.setAttribute('aria-pressed', String(dark));
+    themeToggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  }
+  updateThemeButton();
+  themeToggle.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = theme;
+    explicitTheme = true;
+    try { localStorage.setItem('theme', theme); } catch (_) {}
+    updateThemeButton();
+  });
+  systemTheme.addEventListener('change', event => {
+    if (!explicitTheme) {
+      document.documentElement.dataset.theme = event.matches ? 'dark' : 'light';
+      updateThemeButton();
+    }
+  });
   document.querySelectorAll('.pub').forEach(card => {
     const website = [...card.querySelectorAll('.pub-links a')]
       .find(link => link.textContent.trim() === 'Website');
