@@ -93,7 +93,7 @@ h2 { font-size: 20px; font-weight: 400; margin: 0 0 20px; }
 .pub.has-website { cursor: pointer; }
 .pub:hover { background: var(--hover); }
 .pub-thumb { padding: 0 12px 0 20px; min-width: 0; }
-.pub-thumb img, .pub-thumb video { display: block; width: 100%; max-width: 100%; height: auto; transition: transform .18s ease; }
+.pub-thumb img, .pub-thumb video { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; transition: transform .18s ease; }
 .pub:hover .pub-thumb img, .pub:hover .pub-thumb video { transform: scale(1.025); }
 .pub-info { min-width: 0; padding: 0 20px 0 12px; }
 h3 { font-size: 15px; font-weight: 900; margin: 0 0 3px; line-height: 1.3; }
